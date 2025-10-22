@@ -1,0 +1,93 @@
+{
+  "categories": [
+    {
+      "name": "Telegram Bots",
+      "slug": "telegram",
+      "bots": [
+        {
+          "id": "tg-auto-reply",
+          "title": "Telegram Auto Reply Bot",
+          "description": "Best Bot",
+          "price_note": "",
+          "tags": [
+            "auto reply bot"
+          ],
+          "photo_file_id": "",
+          "gallery": [],
+          "demo": "https://t.me/bot_kunu",
+          "tutorial": {
+            "text": "How to use:\n1) Add bot\n2) Set commands\n3) Deploy...",
+            "links": ""
+          },
+          "photo": "AgACAgUAAxkBAAIFaGjnrE5lwl76WbCuH7gHlWSWj1iWAAJZDGsbRO1AVxWJ_eO-ji1aAQADAgADeAADNgQ",
+          "price": "0"
+        },
+        {
+          "id": "tg-escrow",
+          "title": "Telegram Escrow Bot",
+          "description": "Escrow flow for buyer & seller. Admin mediated release.",
+          "price_note": "",
+          "tags": [
+            "telegram",
+            "escrow"
+          ],
+          "photo_file_id": "",
+          "gallery": [],
+          "demo": "",
+          "tutorial": {
+            "text": "Escrow steps:\n1) Create deal\n2) Deposit\n3) Deliver\n4) Release",
+            "links": ""
+          }
+        },
+        {
+          "id": "423uhui",
+          "title": "Mass dm bot",
+          "description": "mass dm krta hai",
+          "photo_file_id": "AgACAgUAAxkBAAIFaGjnrE5lwl76WbCuH7gHlWSWj1iWAAJZDGsbRO1AVxWJ_eO-ji1aAQADAgADeAADNgQ",
+          "tags": [],
+          "demo": "",
+          "gallery": []
+        },
+        {
+          "title": "Broadcaster",
+          "description": "asd",
+          "price": null,
+          "status": "available",
+          "tags": [],
+          "demo": null,
+          "gallery": [],
+          "photo_file_id": null,
+          "id": "ec5275c5"
+        }
+      ]
+    },
+    {
+      "name": "Instagram Bots",
+      "slug": "instagram",
+      "bots": [
+        {
+          "id": "ig-auto-follow",
+          "title": "Instagram Auto Follow Bot",
+          "description": "Auto follow & like for growth (proxy recommended).",
+          "price_note": "",
+          "tags": [
+            "instagram",
+            "automation"
+          ],
+          "photo_file_id": "",
+          "gallery": [],
+          "demo": "",
+          "tutorial": {
+            "text": "Configure proxy & cooldowns for safe growth.",
+            "links": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "website",
+      "name": "Website",
+      "bots": []
+    }
+  ]
+}

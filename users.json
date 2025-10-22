@@ -1,0 +1,150 @@
+{
+  "users": {
+    "8002105077": {
+      "id": 8002105077,
+      "username": "Sta_R_fallen",
+      "first_name": "𝟊𝚲 𝖑 𝖑 𝚬𝚴 ⌯ 𝐒𝐓𝐀𝐑",
+      "last_name": "",
+      "seen_at": "2025-08-15T07:52:57.249597",
+      "views": [
+        {
+          "bot_id": "tg-auto-reply",
+          "ts": "2025-08-15T07:52:57.249597"
+        }
+      ],
+      "lang": "en"
+    },
+    "8066585080": {
+      "id": 8066585080,
+      "username": "Raonegamex7",
+      "first_name": "RaoneGamex",
+      "last_name": "",
+      "seen_at": "2025-10-13T13:38:42.767181",
+      "views": [
+        {
+          "bot_id": "tg-auto-reply",
+          "ts": "2025-10-07T08:57:37.265806"
+        }
+      ],
+      "lang": "en",
+      "recent_views": [
+        "tg-auto-reply"
+      ],
+      "interest_scores": {
+        "telegram": 8
+      },
+      "request_dates": [
+        "2025-10-10"
+      ]
+    },
+    "7621527145": {
+      "id": 7621527145,
+      "username": "RaoneGamex",
+      "first_name": "Raone",
+      "last_name": "",
+      "seen_at": "2025-10-09T14:48:35.826943",
+      "views": [
+        {
+          "bot_id": "tg-auto-reply",
+          "ts": "2025-09-23T10:44:30.268176"
+        },
+        {
+          "bot_id": "tg-auto-reply",
+          "ts": "2025-09-23T11:44:45.890848"
+        },
+        {
+          "bot_id": "tg-auto-reply",
+          "ts": "2025-10-07T10:10:51.375128"
+        }
+      ],
+      "lang": "en",
+      "interest_scores": {
+        "telegram": 37
+      },
+      "saved": [
+        "tg-auto-reply"
+      ],
+      "recent_views": [
+        "tg-escrow",
+        "tg-auto-reply",
+        "423uhui"
+      ],
+      "request_dates": [
+        "2025-10-10"
+      ]
+    },
+    "6505029441": {
+      "id": 6505029441,
+      "username": "Flywithnik",
+      "first_name": "NIK",
+      "last_name": "",
+      "seen_at": "2025-10-07T09:03:43.223513",
+      "views": [
+        {
+          "bot_id": "tg-auto-reply",
+          "ts": "2025-10-07T09:03:57.215085"
+        }
+      ],
+      "lang": "en",
+      "saved": [],
+      "ab": "B"
+    },
+    "6213697041": {
+      "id": 6213697041,
+      "username": "Patilhitesh7",
+      "first_name": "Hitesh",
+      "lang": "en",
+      "joined_at": "2025-10-09T12:37:29.813807",
+      "views": [],
+      "saved": [],
+      "interest_scores": {
+        "telegram": 51
+      },
+      "is_blocked": false,
+      "seen_at": "2025-10-10T15:07:40.394968",
+      "recent_views": [
+        "tg-auto-reply",
+        "ec5275c5",
+        "423uhui"
+      ],
+      "request_dates": [
+        "2025-10-10",
+        "2025-10-10"
+      ]
+    },
+    "8128031868": {
+      "id": 8128031868,
+      "username": "Saiforbusiness",
+      "first_name": "SAi",
+      "lang": "en",
+      "joined_at": "2025-10-09T14:43:33.525033",
+      "views": [],
+      "saved": [],
+      "interest_scores": {
+        "telegram": 1
+      },
+      "is_blocked": false,
+      "recent_views": [
+        "tg-auto-reply"
+      ],
+      "seen_at": "2025-10-09T14:43:33.525033"
+    },
+    "5998835324": {
+      "id": 5998835324,
+      "username": "Bot_kun69",
+      "first_name": "Rаkkun",
+      "lang": "en",
+      "joined_at": "2025-10-09T18:42:43.348805",
+      "views": [],
+      "saved": [],
+      "interest_scores": {
+        "telegram": 6
+      },
+      "is_blocked": false,
+      "recent_views": [
+        "tg-auto-reply"
+      ],
+      "seen_at": "2025-10-09T18:42:43.348805"
+    }
+  }
+}

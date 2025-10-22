@@ -1,0 +1,20 @@
+{
+  "starts": 39,
+  "searches": 2,
+  "requests": 7,
+  "bot_views": {
+    "tg-auto-reply": 34,
+    "tg-escrow": 2,
+    "423uhui": 10,
+    "ec5275c5": 1
+  },
+  "reviews": {
+    "tg-auto-reply": [
+      5
+    ],
+    "423uhui": [
+      3,
+      5
+    ]
+  }
+}
